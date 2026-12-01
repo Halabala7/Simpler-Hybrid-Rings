@@ -1,0 +1,12 @@
+# creator: dawid halamoda
+bin/
+dist/
+*.prg
+*.iq
+*.der
+*.pem
+*.key
+__pycache__/
+.vscode/
+Thumbs.db
+desktop.ini

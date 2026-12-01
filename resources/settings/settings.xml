@@ -1,0 +1,37 @@
+<!-- creator: dawid halamoda -->
+<settings>
+    <setting propertyKey="@Properties.FontStyle" title="@Strings.FontTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.Font0</listEntry>
+            <listEntry value="1">@Strings.Font1</listEntry>
+            <listEntry value="2">@Strings.Font2</listEntry>
+            <listEntry value="3">@Strings.Font3</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.DayColor" title="@Strings.DayColorTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.Color0</listEntry>
+            <listEntry value="1">@Strings.Color1</listEntry>
+            <listEntry value="2">@Strings.Color2</listEntry>
+            <listEntry value="3">@Strings.Color3</listEntry>
+            <listEntry value="4">@Strings.Color4</listEntry>
+            <listEntry value="5">@Strings.Color5</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.SecColor" title="@Strings.SecColorTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.Color0</listEntry>
+            <listEntry value="1">@Strings.Color1</listEntry>
+            <listEntry value="2">@Strings.Color2</listEntry>
+            <listEntry value="3">@Strings.Color3</listEntry>
+            <listEntry value="4">@Strings.Color4</listEntry>
+            <listEntry value="5">@Strings.Color5</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.ShowSeconds" title="@Strings.ShowSecondsTitle">
+        <settingConfig type="boolean"/>
+    </setting>
+    <setting propertyKey="@Properties.ShowDigital" title="@Strings.ShowDigitalTitle">
+        <settingConfig type="boolean"/>
+    </setting>
+</settings>

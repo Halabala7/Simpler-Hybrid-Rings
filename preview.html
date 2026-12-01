@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!-- creator: dawid halamoda -->
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Podgląd - Hybrid Rings (vívoactive 6)</title>
+<style>
+  body { margin:0; background:#1b1b1f; color:#ddd; font-family:system-ui,sans-serif;
+         display:flex; flex-direction:column; align-items:center; gap:18px; padding:30px; }
+  .row { display:flex; gap:44px; flex-wrap:wrap; justify-content:center; }
+  figure { margin:0; text-align:center; }
+  canvas { border-radius:50%; box-shadow:0 0 0 12px #2c2c30, 0 0 0 14px #444, 0 10px 40px #000; width:300px; height:300px; }
+  figcaption { margin-top:24px; font-size:15px; color:#eee; font-weight:600; }
+  figcaption small { display:block; font-weight:400; color:#999; margin-top:4px; font-size:13px; }
+</style>
+</head>
+<body>
+<h2 style="margin:0">Hybrid Rings – warianty czcionki</h2>
+<div class="row" id="row"></div>
+<script>
+const DAYS = ["NIE","PON","WTO","ŚRO","CZW","PIĄ","SOB"];
+const C = 195, R = 195;
+
+const THEMES = [
+  { name: "A · Obecna", desc: "systemowa, jak teraz",
+    family: "system-ui", stretch: "normal",
+    num: "500 28px", time: "600 46px", date: "500 24px", stat: "500 24px" },
+  { name: "B · Sportowa", desc: "Bahnschrift – styl DIN, techniczny",
+    family: "Bahnschrift", stretch: "normal",
+    num: "400 28px", time: "600 54px", date: "400 25px", stat: "400 25px" },
+  { name: "C · Wąska", desc: "Bahnschrift Condensed – wysokie cyfry",
+    family: "Bahnschrift", stretch: "condensed",
+    num: "400 30px", time: "500 66px", date: "400 27px", stat: "400 27px" },
+  { name: "D · Elegancka", desc: "Segoe UI Light – cienka, lekka",
+    family: "Segoe UI Light", stretch: "normal",
+    num: "300 28px", time: "300 56px", date: "400 24px", stat: "400 24px" },
+];
+
+function setFont(ctx, t, key) {
+  ctx.font = `${t[key]} "${t.family}", system-ui`;
+  ctx.fontStretch = t.stretch;
+}
+
+function handPoly(ctx, a, back, len, hw) {
+  const s = Math.sin(a), c = Math.cos(a);
+  const tx = C + s*len, ty = C - c*len, bx = C - s*back, by = C + c*back;
+  ctx.beginPath();
+  ctx.moveTo(bx + c*hw, by + s*hw); ctx.lineTo(bx - c*hw, by - s*hw);
+  ctx.lineTo(tx - c*hw, ty - s*hw); ctx.lineTo(tx + c*hw, ty + s*hw);
+  ctx.closePath(); ctx.fill();
+  ctx.beginPath(); ctx.arc(tx, ty, hw, 0, 7); ctx.fill();
+  ctx.beginPath(); ctx.arc(bx, by, hw, 0, 7); ctx.fill();
+}
+function hand(ctx, a, back, len, hw, color) {
+  ctx.fillStyle = "#000"; handPoly(ctx, a, back, len, hw + 2);
+  ctx.fillStyle = color;  handPoly(ctx, a, back, len, hw);
+}
+function draw(ctx, t) {
+  const d = new Date(), h = d.getHours(), m = d.getMinutes(), sec = d.getSeconds();
+  ctx.fillStyle = "#000"; ctx.fillRect(0, 0, 390, 390);
+  ctx.textBaseline = "middle"; ctx.textAlign = "center";
+  const ha = ((h % 12) + m/60) * Math.PI/6, ma = (m + sec/60) * Math.PI/30;
+
+  ctx.strokeStyle = "#fff"; ctx.lineWidth = 4; ctx.lineCap = "round";
+  for (let i = 0; i < 12; i++) {
+    if (i % 3 === 0) continue;
+    const a = i * Math.PI/6, s = Math.sin(a), c = Math.cos(a);
+    ctx.beginPath(); ctx.moveTo(C + s*(R-22), C - c*(R-22)); ctx.lineTo(C + s*(R-8), C - c*(R-8)); ctx.stroke();
+  }
+  ctx.fillStyle = "#fff"; setFont(ctx, t, "num");
+  const rr = R - 30;
+  ctx.fillText("12", C, C - rr); ctx.fillText("3", C + rr, C);
+  ctx.fillText("6", C, C + rr);  ctx.fillText("9", C - rr, C);
+  setFont(ctx, t, "time");
+  ctx.fillText(String(h).padStart(2,"0") + ":" + String(m).padStart(2,"0"), C, C - 75);
+  setFont(ctx, t, "date");
+  const dayTxt = DAYS[d.getDay()] + " ";
+  const dateTxt = String(d.getDate()).padStart(2,"0") + "." + String(d.getMonth()+1).padStart(2,"0");
+  const w1 = ctx.measureText(dayTxt).width, w2 = ctx.measureText(dateTxt).width;
+  const x0 = C - (w1 + w2) / 2;
+  ctx.textAlign = "left";
+  ctx.fillStyle = "#ff8c1a"; ctx.fillText(dayTxt, x0, C + 58);
+  ctx.fillStyle = "#bbb";    ctx.fillText(dateTxt, x0 + w1, C + 58);
+  const y = C + 100, hx = C - 78, s = 8;
+  ctx.fillStyle = "#ff1f5a";
+  { const k = (s + 1) / 16; ctx.beginPath();
+    for (let i = 0; i < 40; i++) {
+      const t = 2 * Math.PI * i / 40, st = Math.sin(t);
+      const px = 16 * st*st*st, py = 13*Math.cos(t) - 5*Math.cos(2*t) - 2*Math.cos(3*t) - Math.cos(4*t);
+      ctx.lineTo(hx + px * k, y + (-py - 2.5) * k);
+    }
+    ctx.closePath(); ctx.fill(); }
+  ctx.fillStyle = "#fff"; setFont(ctx, t, "stat");
+  ctx.fillText("86", hx + 14, y);
+  const sx = C + 18;
+  ctx.fillStyle = "#2f8fff";
+  ctx.beginPath(); ctx.ellipse(sx - 4, y - 4, 3, 5, 0, 0, 7); ctx.fill();
+  ctx.beginPath(); ctx.ellipse(sx + 4, y,     3, 5, 0, 0, 7); ctx.fill();
+  ctx.beginPath(); ctx.arc(sx - 4, y + 4, 2, 0, 7); ctx.arc(sx + 4, y + 8, 2, 0, 7); ctx.fill();
+  ctx.fillStyle = "#fff"; ctx.fillText("1586", sx + 13, y);
+  ctx.textAlign = "center";
+  hand(ctx, ha, 14, 95, 5, "#fff");
+  hand(ctx, ma, 14, 150, 5, "#fff");
+  const sa = sec * Math.PI/30;
+  ctx.strokeStyle = "#1e90ff"; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(C - Math.sin(sa)*25, C + Math.cos(sa)*25); ctx.lineTo(C + Math.sin(sa)*165, C - Math.cos(sa)*165); ctx.stroke();
+  ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(C, C, 8, 0, 7); ctx.fill();
+  ctx.fillStyle = "#1e90ff"; ctx.beginPath(); ctx.arc(C, C, 4, 0, 7); ctx.fill();
+}
+
+const row = document.getElementById("row");
+const ctxs = THEMES.map(t => {
+  const f = document.createElement("figure");
+  f.innerHTML = `<canvas width="390" height="390"></canvas><figcaption>${t.name}<small>${t.desc}</small></figcaption>`;
+  row.appendChild(f);
+  return f.querySelector("canvas").getContext("2d");
+});
+function tick(){ THEMES.forEach((t, i) => draw(ctxs[i], t)); }
+tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>

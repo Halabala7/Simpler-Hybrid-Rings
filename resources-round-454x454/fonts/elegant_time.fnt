@@ -1,0 +1,15 @@
+info face="ElegantTime" size=65 bold=0 italic=0 charset="" unicode=1 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=1,1
+common lineHeight=46 base=45 scaleW=512 scaleH=50 pages=1 packed=0
+page id=0 file="elegant_time.png"
+chars count=11
+char id=48 x=2 y=2 width=37 height=46 xoffset=0 yoffset=0 xadvance=37 page=0 chnl=15
+char id=49 x=41 y=2 width=23 height=45 xoffset=0 yoffset=0 xadvance=23 page=0 chnl=15
+char id=50 x=66 y=2 width=34 height=45 xoffset=0 yoffset=0 xadvance=34 page=0 chnl=15
+char id=51 x=102 y=2 width=33 height=46 xoffset=0 yoffset=0 xadvance=33 page=0 chnl=15
+char id=52 x=137 y=2 width=35 height=45 xoffset=0 yoffset=0 xadvance=35 page=0 chnl=15
+char id=53 x=174 y=2 width=33 height=46 xoffset=0 yoffset=0 xadvance=33 page=0 chnl=15
+char id=54 x=209 y=2 width=33 height=46 xoffset=0 yoffset=0 xadvance=33 page=0 chnl=15
+char id=55 x=244 y=2 width=30 height=45 xoffset=0 yoffset=0 xadvance=30 page=0 chnl=15
+char id=56 x=276 y=2 width=34 height=46 xoffset=0 yoffset=0 xadvance=34 page=0 chnl=15
+char id=57 x=312 y=2 width=34 height=46 xoffset=0 yoffset=0 xadvance=34 page=0 chnl=15
+char id=58 x=348 y=2 width=22 height=30 xoffset=0 yoffset=15 xadvance=22 page=0 chnl=15

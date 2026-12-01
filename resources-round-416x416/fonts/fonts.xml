@@ -1,0 +1,11 @@
+<fonts>
+    <font id="SportNum" filename="sport_num.fnt" antialias="true"/>
+    <font id="SportTime" filename="sport_time.fnt" antialias="true"/>
+    <font id="SportSmall" filename="sport_small.fnt" antialias="true"/>
+    <font id="NarrowNum" filename="narrow_num.fnt" antialias="true"/>
+    <font id="NarrowTime" filename="narrow_time.fnt" antialias="true"/>
+    <font id="NarrowSmall" filename="narrow_small.fnt" antialias="true"/>
+    <font id="ElegantNum" filename="elegant_num.fnt" antialias="true"/>
+    <font id="ElegantTime" filename="elegant_time.fnt" antialias="true"/>
+    <font id="ElegantSmall" filename="elegant_small.fnt" antialias="true"/>
+</fonts>

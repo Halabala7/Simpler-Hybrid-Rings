@@ -1,0 +1,31 @@
+<!-- creator: dawid halamoda -->
+<strings>
+    <string id="AppName">Hybrid Rings</string>
+
+    <string id="SettingsTitle">Customize</string>
+    <string id="FontTitle">Font</string>
+    <string id="DayColorTitle">Weekday color</string>
+    <string id="SecColorTitle">Second hand color</string>
+    <string id="ShowSecondsTitle">Second hand</string>
+    <string id="ShowDigitalTitle">Digital time</string>
+
+    <string id="Font0">System</string>
+    <string id="Font1">Sport</string>
+    <string id="Font2">Narrow</string>
+    <string id="Font3">Elegant</string>
+
+    <string id="Color0">Orange</string>
+    <string id="Color1">Blue</string>
+    <string id="Color2">Red</string>
+    <string id="Color3">Green</string>
+    <string id="Color4">Yellow</string>
+    <string id="Color5">White</string>
+
+    <string id="Day1">SUN</string>
+    <string id="Day2">MON</string>
+    <string id="Day3">TUE</string>
+    <string id="Day4">WED</string>
+    <string id="Day5">THU</string>
+    <string id="Day6">FRI</string>
+    <string id="Day7">SAT</string>
+</strings>

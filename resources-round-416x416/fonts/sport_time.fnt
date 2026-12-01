@@ -1,0 +1,15 @@
+info face="SportTime" size=58 bold=0 italic=0 charset="" unicode=1 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=1,1
+common lineHeight=40 base=40 scaleW=512 scaleH=44 pages=1 packed=0
+page id=0 file="sport_time.png"
+chars count=11
+char id=48 x=2 y=2 width=33 height=40 xoffset=0 yoffset=0 xadvance=33 page=0 chnl=15
+char id=49 x=37 y=2 width=20 height=40 xoffset=0 yoffset=0 xadvance=20 page=0 chnl=15
+char id=50 x=59 y=2 width=32 height=40 xoffset=0 yoffset=0 xadvance=32 page=0 chnl=15
+char id=51 x=93 y=2 width=31 height=40 xoffset=0 yoffset=0 xadvance=31 page=0 chnl=15
+char id=52 x=126 y=2 width=34 height=40 xoffset=0 yoffset=0 xadvance=34 page=0 chnl=15
+char id=53 x=162 y=2 width=31 height=40 xoffset=0 yoffset=0 xadvance=31 page=0 chnl=15
+char id=54 x=195 y=2 width=31 height=40 xoffset=0 yoffset=0 xadvance=31 page=0 chnl=15
+char id=55 x=228 y=2 width=28 height=40 xoffset=0 yoffset=0 xadvance=28 page=0 chnl=15
+char id=56 x=258 y=2 width=31 height=40 xoffset=0 yoffset=0 xadvance=31 page=0 chnl=15
+char id=57 x=291 y=2 width=31 height=40 xoffset=0 yoffset=0 xadvance=31 page=0 chnl=15
+char id=58 x=324 y=2 width=21 height=28 xoffset=0 yoffset=12 xadvance=21 page=0 chnl=15

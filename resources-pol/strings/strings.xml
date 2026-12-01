@@ -1,0 +1,31 @@
+<!-- creator: dawid halamoda -->
+<strings>
+    <string id="AppName">Hybrid Rings</string>
+
+    <string id="SettingsTitle">Dostosuj</string>
+    <string id="FontTitle">Czcionka</string>
+    <string id="DayColorTitle">Kolor dnia tygodnia</string>
+    <string id="SecColorTitle">Kolor sekundnika</string>
+    <string id="ShowSecondsTitle">Sekundnik</string>
+    <string id="ShowDigitalTitle">Godzina cyfrowa</string>
+
+    <string id="Font0">Systemowa</string>
+    <string id="Font1">Sportowa</string>
+    <string id="Font2">Wąska</string>
+    <string id="Font3">Elegancka</string>
+
+    <string id="Color0">Pomarańczowy</string>
+    <string id="Color1">Niebieski</string>
+    <string id="Color2">Czerwony</string>
+    <string id="Color3">Zielony</string>
+    <string id="Color4">Żółty</string>
+    <string id="Color5">Biały</string>
+
+    <string id="Day1">NIE</string>
+    <string id="Day2">PON</string>
+    <string id="Day3">WTO</string>
+    <string id="Day4">ŚRO</string>
+    <string id="Day5">CZW</string>
+    <string id="Day6">PIĄ</string>
+    <string id="Day7">SOB</string>
+</strings>

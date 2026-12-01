@@ -1,0 +1,8 @@
+<!-- creator: dawid halamoda -->
+<properties>
+    <property id="FontStyle" type="number">2</property>
+    <property id="DayColor" type="number">0</property>
+    <property id="SecColor" type="number">1</property>
+    <property id="ShowSeconds" type="boolean">true</property>
+    <property id="ShowDigital" type="boolean">true</property>
+</properties>
