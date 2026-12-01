@@ -10,7 +10,7 @@ A clean hybrid watch face for Garmin watches, built with Connect IQ (Monkey C). 
 
 - Uniform-width analog hands with a colored second hand
 - Digital time
-- Weekday and date (e.g. `TUE 01.12`)
+- Weekday and date
 - Heart rate and daily steps
 - Always-on mode with burn-in protection for AMOLED screens
 - English and Polish
